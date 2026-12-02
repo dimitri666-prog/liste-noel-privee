@@ -1,0 +1,26 @@
+{
+  "version": 7,
+  "privateMode": false,
+  "title": "Ma liste de Noël",
+  "context": {
+    "title": "✨ Description / contexte",
+    "text": ""
+  },
+  "people": [],
+  "blocks": [
+    {
+      "type": "list",
+      "title": "Ma liste",
+      "rows": [
+        {
+          "text": "Idée cadeau",
+          "checked": false
+        },
+        {
+          "text": "À compléter…",
+          "checked": false
+        }
+      ]
+    }
+  ]
+}
